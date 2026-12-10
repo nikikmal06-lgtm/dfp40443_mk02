@@ -35,4 +35,4 @@ if (!empty($_SESSION['form_data'])) {
     // Sambung & ambil rekod terkini dari MySQL jika perlu
 }
 
-require 'borang.view.php';
+require 'borang_view.php';
