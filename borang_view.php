@@ -8,7 +8,6 @@
 </head>
 <body class="bg-light py-5">
 <div class="container">
-    <div class="card mx-auto" style="max-width: 650px;">
         <div class="card-body p-4">
 
             <div class="d-flex justify-content-end gap-2 mb-3">
@@ -69,7 +68,6 @@
             </form>
 
         </div>
-    </div>
 </div>
 </body>
 </html>

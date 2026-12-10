@@ -32,7 +32,7 @@ if (!empty($_SESSION['form_data'])) {
         $d = array_merge($d, $decoded);
     }
 } elseif ($src === 'mysql') {
-    // Sambung & ambil rekod terkini dari MySQL jika perlu
+
 }
 
 require 'borang_view.php';
